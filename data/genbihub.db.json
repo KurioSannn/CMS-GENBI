@@ -495,7 +495,7 @@
           "name": "M. Rakha Syailendra",
           "role": "Kepala Divisi",
           "prodiAngkatan": "Informatika '23",
-          "imageUrl": "/members/Raka.gif",
+          "imageUrl": "/members/medkom-rakha.png",
           "sortOrder": 1,
           "createdAt": "2026-11-29T05:55:01.416Z",
           "updatedAt": "2026-11-29T05:55:01.416Z"
@@ -506,7 +506,7 @@
           "name": "Cleo Firman Ferdinand",
           "role": "Staff",
           "prodiAngkatan": "GenBI 2026/2027",
-          "imageUrl": "/members/default-avatar.svg",
+          "imageUrl": "/members/medkom-cleo.png",
           "sortOrder": 2,
           "createdAt": "2026-11-29T05:55:01.416Z",
           "updatedAt": "2026-11-29T05:55:01.416Z"
@@ -517,7 +517,7 @@
           "name": "Aditya Firmansyah Wijaya",
           "role": "Staff",
           "prodiAngkatan": "GenBI 2026/2027",
-          "imageUrl": "/members/default-avatar.svg",
+          "imageUrl": "/members/medkom-aditya.png",
           "sortOrder": 3,
           "createdAt": "2026-11-29T05:55:01.416Z",
           "updatedAt": "2026-11-29T05:55:01.416Z"
@@ -528,7 +528,7 @@
           "name": "Muflihchatur Rofiah",
           "role": "Staff",
           "prodiAngkatan": "Informatika '23",
-          "imageUrl": "/members/Muflih.gif",
+          "imageUrl": "/members/medkom-muflihchatur.png",
           "sortOrder": 4,
           "createdAt": "2026-11-29T05:55:01.416Z",
           "updatedAt": "2026-11-29T05:55:01.416Z"
@@ -539,7 +539,7 @@
           "name": "Ardhea Nathatrya",
           "role": "Staff",
           "prodiAngkatan": "GenBI 2026/2027",
-          "imageUrl": "/members/default-avatar.svg",
+          "imageUrl": "/members/medkom-ardhea.png",
           "sortOrder": 5,
           "createdAt": "2026-11-29T05:55:01.416Z",
           "updatedAt": "2026-11-29T05:55:01.416Z"
@@ -550,7 +550,7 @@
           "name": "Alwina Fariqoh",
           "role": "Staff",
           "prodiAngkatan": "GenBI 2026/2027",
-          "imageUrl": "/members/default-avatar.svg",
+          "imageUrl": "/members/medkom-alwina.png",
           "sortOrder": 6,
           "createdAt": "2026-11-29T05:55:01.416Z",
           "updatedAt": "2026-11-29T05:55:01.416Z"
@@ -561,7 +561,7 @@
           "name": "Naila Sasikirana Gunawan",
           "role": "Staff",
           "prodiAngkatan": "GenBI 2026/2027",
-          "imageUrl": "/members/default-avatar.svg",
+          "imageUrl": "/members/medkom-naila.png",
           "sortOrder": 7,
           "createdAt": "2026-11-29T05:55:01.416Z",
           "updatedAt": "2026-11-29T05:55:01.416Z"
@@ -572,7 +572,7 @@
           "name": "Moh. Yasbi Hammami",
           "role": "Staff",
           "prodiAngkatan": "GenBI 2026/2027",
-          "imageUrl": "/members/default-avatar.svg",
+          "imageUrl": "/members/medkom-yasbi.png",
           "sortOrder": 8,
           "createdAt": "2026-11-29T05:55:01.416Z",
           "updatedAt": "2026-11-29T05:55:01.416Z"
@@ -583,7 +583,7 @@
           "name": "Ifan Zamroni",
           "role": "Staff",
           "prodiAngkatan": "Manajemen '23",
-          "imageUrl": "/members/Ifan.gif",
+          "imageUrl": "/members/medkom-ifan.png",
           "sortOrder": 9,
           "createdAt": "2026-11-29T05:55:01.416Z",
           "updatedAt": "2026-11-29T05:55:01.416Z"
@@ -594,7 +594,7 @@
           "name": "Muhammad Rafi Ardiansyah",
           "role": "Staff",
           "prodiAngkatan": "GenBI 2026/2027",
-          "imageUrl": "/members/default-avatar.svg",
+          "imageUrl": "/members/medkom-rafi.png",
           "sortOrder": 10,
           "createdAt": "2026-11-29T05:55:01.416Z",
           "updatedAt": "2026-11-29T05:55:01.416Z"
@@ -605,7 +605,7 @@
           "name": "Iqbal Raihan",
           "role": "Staff",
           "prodiAngkatan": "GenBI 2026/2027",
-          "imageUrl": "/members/default-avatar.svg",
+          "imageUrl": "/members/medkom-iqbal.png",
           "sortOrder": 11,
           "createdAt": "2026-11-29T05:55:01.416Z",
           "updatedAt": "2026-11-29T05:55:01.416Z"
@@ -616,7 +616,7 @@
           "name": "Aulia Shanda",
           "role": "Staff",
           "prodiAngkatan": "GenBI 2026/2027",
-          "imageUrl": "/members/default-avatar.svg",
+          "imageUrl": "/members/medkom-aulia.png",
           "sortOrder": 12,
           "createdAt": "2026-11-29T05:55:01.416Z",
           "updatedAt": "2026-11-29T05:55:01.416Z"
@@ -627,7 +627,7 @@
           "name": "Muhammad Ananda H.",
           "role": "Staff",
           "prodiAngkatan": "GenBI 2026/2027",
-          "imageUrl": "/members/default-avatar.svg",
+          "imageUrl": "/members/medkom-ananda.png",
           "sortOrder": 13,
           "createdAt": "2026-11-29T05:55:01.416Z",
           "updatedAt": "2026-11-29T05:55:01.416Z"
@@ -638,7 +638,7 @@
           "name": "Allya Dyah Styowati",
           "role": "Staff",
           "prodiAngkatan": "GenBI 2026/2027",
-          "imageUrl": "/members/default-avatar.svg",
+          "imageUrl": "/members/medkom-allya.png",
           "sortOrder": 14,
           "createdAt": "2026-11-29T05:55:01.416Z",
           "updatedAt": "2026-11-29T05:55:01.416Z"
@@ -1423,7 +1423,7 @@
       "name": "M. Rakha Syailendra",
       "role": "Kepala Divisi",
       "prodiAngkatan": "Informatika '23",
-      "imageUrl": "/members/Raka.gif",
+      "imageUrl": "/members/medkom-rakha.png",
       "sortOrder": 1,
       "createdAt": "2026-11-29T05:55:01.416Z",
       "updatedAt": "2026-11-29T05:55:01.416Z"
@@ -1434,7 +1434,7 @@
       "name": "Cleo Firman Ferdinand",
       "role": "Staff",
       "prodiAngkatan": "GenBI 2026/2027",
-      "imageUrl": "/members/default-avatar.svg",
+      "imageUrl": "/members/medkom-cleo.png",
       "sortOrder": 2,
       "createdAt": "2026-11-29T05:55:01.416Z",
       "updatedAt": "2026-11-29T05:55:01.416Z"
@@ -1445,7 +1445,7 @@
       "name": "Aditya Firmansyah Wijaya",
       "role": "Staff",
       "prodiAngkatan": "GenBI 2026/2027",
-      "imageUrl": "/members/default-avatar.svg",
+      "imageUrl": "/members/medkom-aditya.png",
       "sortOrder": 3,
       "createdAt": "2026-11-29T05:55:01.416Z",
       "updatedAt": "2026-11-29T05:55:01.416Z"
@@ -1456,7 +1456,7 @@
       "name": "Muflihchatur Rofiah",
       "role": "Staff",
       "prodiAngkatan": "Informatika '23",
-      "imageUrl": "/members/Muflih.gif",
+      "imageUrl": "/members/medkom-muflihchatur.png",
       "sortOrder": 4,
       "createdAt": "2026-11-29T05:55:01.416Z",
       "updatedAt": "2026-11-29T05:55:01.416Z"
@@ -1467,7 +1467,7 @@
       "name": "Ardhea Nathatrya",
       "role": "Staff",
       "prodiAngkatan": "GenBI 2026/2027",
-      "imageUrl": "/members/default-avatar.svg",
+      "imageUrl": "/members/medkom-ardhea.png",
       "sortOrder": 5,
       "createdAt": "2026-11-29T05:55:01.416Z",
       "updatedAt": "2026-11-29T05:55:01.416Z"
@@ -1478,7 +1478,7 @@
       "name": "Alwina Fariqoh",
       "role": "Staff",
       "prodiAngkatan": "GenBI 2026/2027",
-      "imageUrl": "/members/default-avatar.svg",
+      "imageUrl": "/members/medkom-alwina.png",
       "sortOrder": 6,
       "createdAt": "2026-11-29T05:55:01.416Z",
       "updatedAt": "2026-11-29T05:55:01.416Z"
@@ -1489,7 +1489,7 @@
       "name": "Naila Sasikirana Gunawan",
       "role": "Staff",
       "prodiAngkatan": "GenBI 2026/2027",
-      "imageUrl": "/members/default-avatar.svg",
+      "imageUrl": "/members/medkom-naila.png",
       "sortOrder": 7,
       "createdAt": "2026-11-29T05:55:01.416Z",
       "updatedAt": "2026-11-29T05:55:01.416Z"
@@ -1500,7 +1500,7 @@
       "name": "Moh. Yasbi Hammami",
       "role": "Staff",
       "prodiAngkatan": "GenBI 2026/2027",
-      "imageUrl": "/members/default-avatar.svg",
+      "imageUrl": "/members/medkom-yasbi.png",
       "sortOrder": 8,
       "createdAt": "2026-11-29T05:55:01.416Z",
       "updatedAt": "2026-11-29T05:55:01.416Z"
@@ -1511,7 +1511,7 @@
       "name": "Ifan Zamroni",
       "role": "Staff",
       "prodiAngkatan": "Manajemen '23",
-      "imageUrl": "/members/Ifan.gif",
+      "imageUrl": "/members/medkom-ifan.png",
       "sortOrder": 9,
       "createdAt": "2026-11-29T05:55:01.416Z",
       "updatedAt": "2026-11-29T05:55:01.416Z"
@@ -1522,7 +1522,7 @@
       "name": "Muhammad Rafi Ardiansyah",
       "role": "Staff",
       "prodiAngkatan": "GenBI 2026/2027",
-      "imageUrl": "/members/default-avatar.svg",
+      "imageUrl": "/members/medkom-rafi.png",
       "sortOrder": 10,
       "createdAt": "2026-11-29T05:55:01.416Z",
       "updatedAt": "2026-11-29T05:55:01.416Z"
@@ -1533,7 +1533,7 @@
       "name": "Iqbal Raihan",
       "role": "Staff",
       "prodiAngkatan": "GenBI 2026/2027",
-      "imageUrl": "/members/default-avatar.svg",
+      "imageUrl": "/members/medkom-iqbal.png",
       "sortOrder": 11,
       "createdAt": "2026-11-29T05:55:01.416Z",
       "updatedAt": "2026-11-29T05:55:01.416Z"
@@ -1544,7 +1544,7 @@
       "name": "Aulia Shanda",
       "role": "Staff",
       "prodiAngkatan": "GenBI 2026/2027",
-      "imageUrl": "/members/default-avatar.svg",
+      "imageUrl": "/members/medkom-aulia.png",
       "sortOrder": 12,
       "createdAt": "2026-11-29T05:55:01.416Z",
       "updatedAt": "2026-11-29T05:55:01.416Z"
@@ -1555,7 +1555,7 @@
       "name": "Muhammad Ananda H.",
       "role": "Staff",
       "prodiAngkatan": "GenBI 2026/2027",
-      "imageUrl": "/members/default-avatar.svg",
+      "imageUrl": "/members/medkom-ananda.png",
       "sortOrder": 13,
       "createdAt": "2026-11-29T05:55:01.416Z",
       "updatedAt": "2026-11-29T05:55:01.416Z"
@@ -1566,7 +1566,7 @@
       "name": "Allya Dyah Styowati",
       "role": "Staff",
       "prodiAngkatan": "GenBI 2026/2027",
-      "imageUrl": "/members/default-avatar.svg",
+      "imageUrl": "/members/medkom-allya.png",
       "sortOrder": 14,
       "createdAt": "2026-11-29T05:55:01.416Z",
       "updatedAt": "2026-11-29T05:55:01.416Z"
